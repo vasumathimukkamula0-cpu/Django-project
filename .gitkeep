@@ -1,0 +1,4 @@
+type nul > apps\.gitkeep
+type nul > static\.gitkeep
+type nul > media\.gitkeep
+type nul > templates\.gitkeep
